@@ -1,0 +1,9 @@
+cache/
+out/
+broadcast/
+docs/
+.env
+node_modules/
+.vercel/
+dist/
+lib/
